@@ -84,7 +84,12 @@ tag is pushed; the steps around it stay manual. Never publish a locally built in
    Publishing it is what offers it to every copy of MDGlint that checks for updates; a draft is
    never offered, and a pre-release only to copies that get beta versions. A published release is immutable: its files and tag can't
    change, so a mistake is fixed with a new version, and a version number is never reused.
-8. **Close the milestone.**
+   Leave **Set as the latest release** ticked, and **Set as a pre-release** unticked for a stable
+   version.
+8. **Check the update**: in a copy of the previous release, choose **⋯ ▸ Check for updates
+   now**, and check that it offers the new version with an **Install** button that installs it
+   and opens MDGlint again (the smoke test can't try this before publishing).
+9. **Close the milestone.**
 
 ## Keeping updates working
 
