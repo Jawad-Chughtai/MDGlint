@@ -74,7 +74,10 @@ tag is pushed; the steps around it stay manual. Never publish a locally built in
 6. **Capture the showcase**: light and dark screenshots or a short GIF of the release's headline
    feature, using a sample document with no personal files, paths or names visible
    (`docs/images/sample.md` is the one the README screenshots show). If the window looks
-   different, retake `docs/images/screenshot-light.png` and `screenshot-dark.png` too.
+   different, retake `docs/images/screenshot-light.png` and `screenshot-dark.png` too. Add the
+   showcase to `docs/images/` (for example `showcase-1.1.gif`) through a pull request, and show
+   it in the notes from a raw URL pinned to that commit: GitHub has no API for attaching images
+   to release notes, and an extra release asset would go beyond the release format.
 7. **Publish the draft**: add the showcase images to its notes, check the notes and the hash,
    verify the downloaded installer's attestation
    (`gh attestation verify MDGlintSetup.exe -R Jawad-Chughtai/MDGlint`), and publish it.
