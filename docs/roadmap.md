@@ -50,6 +50,9 @@ Milestone: [1.4 Navigation](https://github.com/Jawad-Chughtai/MDGlint/milestone/
 - **Find in page** (#27), Ctrl+F, with match count and next/previous.
 - **Recent files** list (#28), stored locally and clearable.
 - A proper menu or command bar (#29) for the growing set of actions, with keyboard shortcuts.
+- **Clickable file paths in inline code** (#76): a code span that is just a relative path to an
+  existing file or folder opens it, under the local-link rule (Markdown in MDGlint, anything else
+  shown in Explorer).
 
 ## 1.5 — Tabs
 
